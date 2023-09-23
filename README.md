@@ -1,6 +1,6 @@
 # LeeTracker Android App
 
-<img width="100" alt="leet-logo-removebg-preview" src="https://placehold.co/600x400?text=Screenshot">
+![MicrosoftTeams-image (12)](https://placehold.co/600x400?text=Screenshot)
 
  
 ## Table of Contents
