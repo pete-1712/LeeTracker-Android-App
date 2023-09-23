@@ -1,6 +1,7 @@
 # LeeTracker Android App
 
-![MicrosoftTeams-image (12)](https://placehold.co/600x400?text=Screenshot)
+<img width="100" alt="logo" src="https://placehold.co/600x400?text=Screenshot">
+
 
  
 ## Table of Contents
