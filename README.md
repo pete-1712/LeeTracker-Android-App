@@ -1,5 +1,6 @@
 # LeeTracker Android App
 
+<img width="255" alt="leet-logo-removebg-preview" src="https://placehold.co/600x400?text=Screenshot">
 
  
 ## Table of Contents
@@ -12,11 +13,14 @@
 - [Feedback](##Feedback)
 
 
-<img width="100" alt="leet-logo" src="https://placehold.co/600x400?text=Screenshot">
 
 
 ## Overview
 LeetCode Friends Tracker is an Android app designed to enhance your coding practice experience by keeping you motivated, informed, and connected with your friends on LeetCode. This app leverages the LeetCode API to provide personalized notifications about your friends' submissions and allows you to track your coding progress over time.
+
+### Screenshots
+<img width="1035" alt="leetracker" src="https://placehold.co/600x400?text=Screenshot">
+
 
 
 
