@@ -12,7 +12,7 @@
 - [Feedback](##Feedback)
 
 
-<img width="411" alt="leet-logo" src="https://placehold.co/600x400?text=Screenshot">
+<img width="100" alt="leet-logo" src="https://placehold.co/600x400?text=Screenshot">
 
 
 ## Overview
