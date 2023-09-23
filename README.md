@@ -34,7 +34,7 @@ LeetCode Friends Tracker is an Android app designed to enhance your coding pract
 
 ## Installation
 
-1. Download the app: `git clone https://github.com/yourusername/leetcode-friends-tracker.git`
+1. Download the app: [`git clone https://github.com/yourusername/leetcode-friends-tracker.git`](https://example.com/app)
 
 
 ## Usage
@@ -51,8 +51,8 @@ LeetCode Friends Tracker is an Android app designed to enhance your coding pract
 
 ## Contributors
 
-- [Developer](https://github.com/yourusername)
-- [Contributor](https://github.com/teammateusername)
+- [Developer](https://github.com/example)
+- [Contributor](https://github.com/example)
 
 ## Feedback and Contributions
 
