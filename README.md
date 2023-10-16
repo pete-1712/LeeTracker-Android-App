@@ -1,8 +1,7 @@
 # LeeTracker Android App
-
+<center> 
 <img width="100" alt="logo" src="https://placehold.co/600x400?text=Screenshot">
-
-
+</center>
  
 ## Table of Contents
 - [Overview](#Overview)
